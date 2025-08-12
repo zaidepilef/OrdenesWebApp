@@ -1,0 +1,12 @@
+{
+  "/ordenes": {
+    "target": "https://localhost:44322",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/productos": {
+    "target": "https://localhost:44322",
+    "secure": false,
+    "changeOrigin": true
+  }
+}
